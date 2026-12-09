@@ -1,0 +1,11 @@
+My name is Alexandr Babac, I'm 39 years old (born February 26, 1987), and I live in Moldova. I live with my wife Tatiana—we got married on November 11, 2011 (11.11.2011), celebrating 15 years of marriage—our 13-year-old son Artemiy, who is in the 7th grade and trains in swimming, and our 5-year-old cat named Karamelka.
+
+I'm a Senior Frontend Developer at Insight AI (formerly Amdaris) with five years of experience building large-scale web and mobile applications (including Helios, Robert Walters Zenith, Vysus Equinor, Omne, BIG3, and OmaraPay). My core stack includes TypeScript, React, React Native, Next.js, Node.js, MUI, Tailwind CSS, Zustand, TanStack Query, AG Grid, D3, and Konva. I hold the Anthropic Claude Certified Developer – Foundations (CCDV-F) certification along with credentials in Claude Code and GitHub Copilot, and I'm currently transitioning toward an AI Engineer role—studying Python, MCP, and multi-agent frameworks (LangGraph, PydanticAI, Strands), and experimenting with local LLMs via Ollama on my dual-monitor Windows 11 workstation in WebStorm and Cursor.
+
+Outside of work, I'm a dedicated endurance athlete training toward my first IRONMAN / IRONMAN 70.3 triathlon:
+
+Running: I compete in 10Ks and half marathons and have run the Chișinău Marathon seven years in a row. My 10K PB is 35:21, and my main target is breaking 35 minutes (sub-3:29/km pace), tracked on my Garmin Forerunner 965 with a shoe rotation spanning Nike Vaporfly 3/4, Vomero 18, Adidas Adios Pro, and Takumi Sen 11.
+
+Cycling, Swimming & Gym: I ride a Bulls Copperhead MTB (29" tubeless) on dirt trails with a Garmin Edge 540, swim laps at lunchtime using paddles, fins, and a snorkel, and do regular gym strength sessions.
+
+In my free time, I love light 3–7 day European city breaks with just a cabin bag from Chișinău—often combining travel with races in cities like Rome, Naples, and Budapest, or exploring Venice, Amsterdam, Barcelona, Crete, and the French Riviera. At home, I brew coffee on a Nespresso Magimix machine (favoring Ethiopian Arabica lattes), enjoy Mediterranean snorkeling, crucian carp fishing, series like Peaky Blinders, Dexter, and House of the Dragon, and music ranging from The Prodigy to Raffaella Carrà. I also drive a 2016 Chevrolet Volt 2 LT and enjoy DIY appliance troubleshooting.
